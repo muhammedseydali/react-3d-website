@@ -1,0 +1,152 @@
+.contact {
+    height: 100%;
+    display: flex;
+    gap: 100px;
+}
+
+.cSection {
+    width: 50%;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.cSection:last-child {
+    background-color: rgba(2, 2, 45, 0.187);
+    margin: 50px 0px;
+    padding: 50px;
+    border-radius: 50% 0px;
+    box-sizing: border-box;
+}
+
+form {
+    width: 80%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: rgba(2, 2, 45, 0.066);
+    padding: 50px;
+    border-radius: 50px;
+    box-sizing: border-box;
+}
+
+input,
+textarea {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    /* Make inputs fill container */
+    box-sizing: border-box;
+}
+
+.formItem {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-size: 13px;
+}
+
+.formButton {
+    background-color: #dd4c62;
+    color: white;
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+@media (max-width: 1280px) {
+    form {
+        width: 100%;
+        padding: 40px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .contact {
+        gap: 30px;
+    }
+
+    form {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact {
+        flex-direction: column;
+        gap: 0;
+        padding: 0;
+    }
+
+    .cSection {
+        width: 100%;
+        padding: 20px 16px;
+    }
+
+    .cSection:first-child {
+        height: auto;
+        min-height: 70vh;
+    }
+
+    .cSection:last-child {
+        height: auto;
+        min-height: 30vh;
+        margin: 20px 0;
+        padding: 30px 16px;
+        border-radius: 30px 0px;
+    }
+
+    form {
+        width: 100%;
+        padding: 30px 20px;
+        border-radius: 30px;
+    }
+
+    input,
+    textarea {
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    .formButton {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 430px) {
+
+    .cSection {
+        padding: 20px 12px;
+    }
+
+    .cSection:last-child {
+        margin: 15px 0;
+        padding: 20px 12px;
+        border-radius: 20px 0px;
+    }
+
+    form {
+        padding: 20px 16px;
+        border-radius: 20px;
+        gap: 16px;
+    }
+
+    input,
+    textarea {
+        padding: 12px;
+    }
+
+    .formButton {
+        padding: 14px;
+        font-size: 14px;
+    }
+}
